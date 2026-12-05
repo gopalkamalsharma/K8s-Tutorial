@@ -42,7 +42,7 @@ eksctl create cluster --name cluster-name  \
 
 ## Mumbai: <br/>
 `
-eksctl create cluster --name demo-cluster-1 --region ap-south-1 --node-type t2.medium  --nodes-min 2 --node-max 2 --zones ap-south-1a,ap-south-1b
+eksctl create cluster --name demo-cluster-1 --region ap-south-1 --nodes-type t2.medium  --nodes-min 2 --node-max 2 --zones ap-south-1a,ap-south-1b
 `
 
 ## Note: Cluster creation will take 5 to 10 mins of time (we have to wait).
